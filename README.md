@@ -19,6 +19,11 @@ npm run build
 npm run preview
 ```
 
+## Deploy to GitHub Pages
+The GitHub Actions workflow builds the app and deploys it to Pages whenever changes are pushed to `main`.
+In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
+The project site is available at `https://lukasondiek.github.io/Amaray-mockup/` after the workflow completes.
+
 ## Included workspaces
 - Home overview
 - Goals overview and action-points log
