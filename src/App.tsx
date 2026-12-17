@@ -131,7 +131,7 @@ export default function App() {
 
   if (!signedIn) return <div className="login">
     <section className="login-art">
-      <div className="brand"><span className="brand-icon"><Stethoscope /></span><span>Care<strong>Ops</strong><small>GROUP OPERATIONS</small></span></div>
+      <div className="brand"><span className="brand-icon"><Stethoscope /></span><span>Amaray dashboards</span></div>
       <div><p className="eyebrow">ONE CONNECTED PRACTICE</p><h1>Better visibility.<br/><em>Better care.</em></h1><p className="login-copy">A unified operations workspace for clinical, financial and patient experience teams.</p>
         <div className="login-stats"><div><b>02</b><span>Branches</span></div><div><b>10</b><span>Workspaces</span></div><div><b>360°</b><span>Visibility</span></div></div>
       </div><small className="login-foot">KITALE · BUNGOMA <span>DEMO ENVIRONMENT</span></small>
@@ -222,7 +222,7 @@ export default function App() {
   };
 
   return <div className="shell">
-    <aside className={`sidebar ${mobileOpen ? 'open' : ''}`}><div className="brand"><span className="brand-icon"><Stethoscope/></span><span>Care<strong>Ops</strong><small>GROUP OPERATIONS</small></span><button className="close-menu" onClick={() => setMobileOpen(false)}><X/></button></div>
+    <aside className={`sidebar ${mobileOpen ? 'open' : ''}`}><div className="brand"><span className="brand-icon"><Stethoscope/></span><span>Amaray dashboards</span><button className="close-menu" onClick={() => setMobileOpen(false)}><X/></button></div>
       <div className="workspace-label">WORKSPACE</div><nav>{nav.map(group => { const items = group.items.filter(i => roleModules.includes(i.name)); return items.length ? <div className="nav-group" key={group.group}><p>{group.group}</p>{items.map(item => {const Icon=item.icon;return <button key={item.name} className={`nav-item ${page===item.name?'active':''}`} onClick={() => go(item.name)}><Icon size={17}/>{item.name}</button>})}</div> : null; })}</nav>
       <div className="sidebar-bottom"><div className="help-box"><b>Need a hand?</b><p>Explore the demo workspaces and reporting views.</p><span>Help centre <ChevronRight size={13}/></span></div><div className="user-mini"><span className="avatar">DU</span><span><b>Demo User</b><small>{role}</small></span><button title="Sign out" onClick={() => setSignedIn(false)}><LogOut size={16}/></button></div></div>
     </aside>
